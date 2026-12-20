@@ -350,6 +350,93 @@
     .nav .btn { display: none; }
     .visual .cap { position: static; display: block; border-radius: 0; text-align: center; padding: 8px 10px; }
   }
+
+  /* ===== premium 3D layer ===== */
+  :root { --gold: #D6B27A; --gold-2: #F3DDB5; --deep: #061C27; }
+  html { font-size: 17px; }
+  .nav { transition: background .35s, border-color .35s; }
+  .nav.on-dark { background: linear-gradient(180deg, rgba(6,28,39,0.85), rgba(6,28,39,0.45)); backdrop-filter: none; -webkit-backdrop-filter: none; border-bottom-color: rgba(255,255,255,0.08); }
+  .nav.on-dark .brand, .nav.on-dark .menu a { color: #EAF4F7; }
+  .nav.on-dark .brand .tag { color: #CFE3EA; border-color: rgba(255,255,255,0.25); }
+  .hero { position: relative; overflow: hidden; margin-top: -68px; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: 150px 0 120px;
+    background: radial-gradient(120% 90% at 78% 40%, #0F4B60 0%, #08303F 42%, var(--deep) 100%); border-bottom: 0; color: #fff; }
+  .hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .hero-veil { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(6,28,39,0.92) 0%, rgba(6,28,39,0.55) 34%, rgba(6,28,39,0) 58%), linear-gradient(180deg, rgba(6,28,39,0) 70%, rgba(6,28,39,0.6) 100%); }
+  .hero .wrap { position: relative; z-index: 2; width: 100%; max-width: 1240px; pointer-events: none; }
+  .hero .copy { max-width: 560px; pointer-events: auto; }
+  .hero .eyebrow { color: var(--gold-2); letter-spacing: .22em; }
+  .hero h1 { color: #fff; font-size: clamp(2.5rem, 5.4vw, 4.4rem); line-height: 1.12; letter-spacing: -0.035em; margin: 18px 0 22px; }
+  .hero h1 em { background: linear-gradient(100deg, var(--gold-2), var(--gold) 55%, #B8894B); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .lead { color: rgba(234,244,247,0.82); font-size: 1.14rem; }
+  .hero .btn-primary { background: linear-gradient(135deg, var(--gold-2), var(--gold)); color: #1E1608; box-shadow: 0 12px 30px rgba(214,178,122,0.35); }
+  .hero .btn-primary:hover { filter: brightness(1.05); }
+  .hero .btn-outline { background: rgba(255,255,255,0.06); color: #fff; border-color: rgba(255,255,255,0.35); backdrop-filter: blur(6px); }
+  .hero .btn-outline:hover { background: rgba(255,255,255,0.14); }
+  .hero .status { color: rgba(234,244,247,0.7); }
+  .hero .status i { background: var(--gold); box-shadow: 0 0 0 4px rgba(214,178,122,0.22); }
+  .chips3d { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 10px; pointer-events: auto; max-width: 620px; }
+  .chips3d li { padding: 12px 16px; border-radius: 14px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25), inset 0 1px 0 rgba(255,255,255,0.18); display: grid; gap: 2px; animation: floaty 6s ease-in-out infinite; animation-delay: var(--d); }
+  .chips3d b { font-size: .8rem; color: var(--gold-2); letter-spacing: .08em; }
+  .chips3d span { font-size: .92rem; color: #fff; font-weight: 600; }
+  .chips3d li::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #35D48A; box-shadow: 0 0 10px #35D48A; margin-bottom: 4px; }
+  @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  .scroll-cue { position: absolute; left: 50%; bottom: -70px; transform: translateX(-50%); width: 26px; height: 42px; border: 1.5px solid rgba(255,255,255,0.4); border-radius: 14px; pointer-events: auto; }
+  .scroll-cue span { position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: var(--gold-2); animation: cue 1.8s ease-in-out infinite; }
+  @keyframes cue { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+
+  .stats { padding: 0; margin-top: -1px; background: var(--deep); }
+  .stats .grid { border: 0; border-radius: 0; background: transparent; }
+  .stat { border-right: 1px solid rgba(255,255,255,0.1); padding: 30px 26px 36px; }
+  .stat .n { color: #fff; font-size: 2.4rem; } .stat .n small { color: var(--gold-2); }
+  .stat .l { color: rgba(234,244,247,0.65); }
+
+  section.block { padding: 110px 0; }
+  .block-head h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); letter-spacing: -0.03em; }
+  .eyebrow { letter-spacing: .2em; }
+
+  #business { background: linear-gradient(180deg, #F4F8FA 0%, #fff 100%); }
+  .scrolly { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; align-items: start; }
+  .steps { display: grid; gap: 26vh; padding: 8vh 0 42vh; }
+  .stepcard { position: relative; padding: 30px 30px 28px; border-radius: 20px; background: #fff; border: 1px solid var(--line); box-shadow: 0 1px 0 rgba(11,46,63,0.04);
+    transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s, border-color .5s, opacity .5s; opacity: .45; transform: translateX(-6px) scale(.98); }
+  .stepcard.on { opacity: 1; transform: none; border-color: rgba(214,178,122,0.6); box-shadow: 0 30px 60px rgba(11,46,63,0.12), 0 0 0 4px rgba(214,178,122,0.12); }
+  .stepcard .no { font-size: .8rem; font-weight: 800; letter-spacing: .2em; color: var(--gold); }
+  .stepcard h3 { font-size: 1.55rem; margin: 8px 0 10px; color: var(--navy); }
+  .stepcard h3 small { font-size: .95rem; color: var(--primary); font-weight: 700; margin-left: 6px; }
+  .stepcard p { margin: 0 0 12px; color: var(--muted); }
+  .stepcard ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .stepcard li { font-size: .92rem; color: var(--ink); padding-left: 18px; position: relative; }
+  .stepcard li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 2px; background: var(--gold); }
+  .stage { position: sticky; top: 96px; height: calc(100vh - 140px); max-height: 760px; border-radius: 28px; overflow: hidden;
+    background: radial-gradient(90% 80% at 50% 35%, #FFFFFF 0%, #EAF3F6 60%, #DCEAF0 100%); box-shadow: 0 40px 80px rgba(11,46,63,0.14), inset 0 0 0 1px rgba(11,46,63,0.06); }
+  .stage canvas { width: 100%; height: 100%; display: block; }
+  .stage-tag { position: absolute; left: 22px; top: 22px; display: inline-flex; gap: 10px; align-items: center; padding: 9px 14px; border-radius: 999px; background: rgba(255,255,255,0.75); backdrop-filter: blur(10px); font-weight: 700; color: var(--navy); font-size: .92rem; box-shadow: 0 6px 18px rgba(11,46,63,0.1); }
+  .stage-tag i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(214,178,122,0.25); }
+
+  .product { transition: transform .4s, box-shadow .4s; transform-style: preserve-3d; }
+  .product:hover { box-shadow: 0 30px 60px rgba(11,46,63,0.14); }
+  #products .shots { margin: 6px 0 56px; }
+
+  .rv { opacity: 0; transform: translateY(26px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .rv.in { opacity: 1; transform: none; }
+  .partner { background: radial-gradient(100% 120% at 85% 0%, #0F4B60 0%, var(--deep) 70%); }
+  .partner .btn-primary { background: linear-gradient(135deg, var(--gold-2), var(--gold)); color: #1E1608; }
+
+  @media (max-width: 960px) {
+    .hero { align-items: flex-start; padding: 56px 0 0; min-height: 0; flex-direction: column; }
+    .hero-canvas { position: relative; inset: auto; height: 54vh; order: 2; margin-top: -20px; }
+    .hero-veil { background: linear-gradient(180deg, rgba(6,28,39,0) 60%, rgba(6,28,39,0.55) 100%); }
+    .hero .wrap { order: 1; }
+    .chips3d { grid-template-columns: 1fr 1fr; margin-top: 26px; }
+    .hero { margin-top: -68px; padding-top: 120px; }
+    .scroll-cue { display: none; }
+    .scrolly { grid-template-columns: 1fr; gap: 0; }
+    .stage { grid-row: 1; top: 68px; height: 44vh; border-radius: 20px; z-index: 2; }
+    .steps { gap: 40vh; padding: 6vh 0 30vh; }
+    .stepcard { opacity: .7; }
+  }
+  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; } .chips3d li { animation: none; } }
 </style>
 </head>
 <body>
@@ -375,7 +462,9 @@
 </header>
 
 <main id="main">
-  <section class="hero">
+  <section class="hero" id="top">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-veil" aria-hidden="true"></div>
     <div class="wrap">
       <div class="copy">
         <span class="eyebrow">Senior Safety Lab · 시니어안심연구소</span>
@@ -387,6 +476,60 @@
           <a class="btn btn-outline" href="app/">낙상지키미 체험</a>
         </div>
         <div class="status"><i aria-hidden="true"></i>2027년 1월 법인 설립 예정 · 현재 준비 중</div>
+      <ul class="chips3d" aria-label="집 안에서 살피는 것">
+        <li style="--d:0s"><b>계단</b><span>손잡이 설치</span></li>
+        <li style="--d:1.2s"><b>욕실</b><span>미끄럼 방지 · 안전바</span></li>
+        <li style="--d:2.4s"><b>문턱</b><span>경사로로 낮춤</span></li>
+        <li style="--d:3.6s"><b>밤길</b><span>발밑등 · 조명</span></li>
+      </ul>
+      </div>
+
+      <a class="scroll-cue" href="#business" aria-label="아래로"><span></span></a>
+
+    </div>
+  </section>
+
+  <section class="stats" aria-label="핵심 수치">
+    <div class="wrap">
+      <div class="grid">
+        <div class="stat"><div class="n">24<small>년</small></div><div class="l">물리치료사 임상 경력으로 설계한 기준</div></div>
+        <div class="stat"><div class="n">5<small>분</small></div><div class="l">카메라 앞에서 3가지 동작, 터치 없이</div></div>
+        <div class="stat"><div class="n">88.8<small>%</small></div><div class="l">복지관 5곳 89명 조사, 필요성 긍정</div></div>
+        <div class="stat"><div class="n">0<small>건</small></div><div class="l">영상·음성 서버 전송 없음, 기기 안에서 처리</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="business">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="eyebrow">What we do</span>
+        <h2>시니어안심연구소가 하는 일</h2>
+        <p class="lead">낙상은 몸, 사람, 공간이 함께 만듭니다.<br>
+          그래서 세 가지를 같이 보고, 실무자 교육 과정을 준비하고 있습니다.</p>
+      </div>
+      <div class="scrolly">
+        <div class="steps">
+          <article class="stepcard" data-state="measure"><span class="no">01</span><h3>재기 <small>낙상지키미</small></h3><p>스마트폰 카메라로 균형과 하체 근력을 잽니다. 복지관·보건소 프로그램에서 월 1회 같은 방법으로 변화를 봅니다.</p><ul><li>한발서기 · 의자 일어서기 · 무릎 올리기</li><li>약 5분, 터치 없이 말로</li></ul></article>
+          <article class="stepcard" data-state="teach"><span class="no">02</span><h3>가르치기 <small>직원 낙상예방 교육</small></h3><p>요양시설·주간보호 직원이 이동 보조, 넘어졌을 때 대응, 사고 기록을 직접 해 보는 대면 실습 교육입니다.</p><ul><li>우리 시설 안에서 2~3시간</li><li>실습 확인표 · 기록 양식 제공</li></ul></article>
+          <article class="stepcard" data-state="inspect"><span class="no">03</span><h3>살피기 <small>주거환경 점검</small></h3><p>문턱, 욕실, 계단, 조명, 통로처럼 넘어지게 만드는 공간을 점검표로 살피고 고칠 목록을 드립니다.</p><ul><li>공간마다 사진 기록</li><li>바로 · 이번 달 · 예산 필요로 우선순위</li></ul></article>
+          <article class="stepcard" data-state="course"><span class="no">04</span><h3>실무자 교육 과정 <small>준비 중</small></h3><p>고령자 낙상예방 주거환경 실무를 배우는 대면 교육 과정을 준비하고 있습니다. 일정은 소식에서 알려 드립니다.</p><ul><li>실습 중심 대면 교육</li><li>온라인 강의만으로 끝내지 않습니다</li></ul></article>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <canvas id="bizCanvas"></canvas>
+          <div class="stage-tag"><i></i><span id="stageTag">재기 · 낙상지키미</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="products">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="eyebrow">Product · 낙상지키미</span>
+        <h2>대표 제품 「낙상지키미」<br>측정에서 추적까지, 세 가지 구성</h2>
+        <p class="lead">카메라 측정 앱을 중심으로 종이 검사지와 측정 발판이 단계적으로 더해집니다.<br>
+          모두 같은 임상 기준과 판정 등급을 씁니다.</p>
       </div>
       <div class="shots" role="group" aria-label="측정 앱 화면 시안">
         <figure class="shot">
@@ -429,45 +572,6 @@
           </div></div>
         </figure>
         <p class="shots-note">대표 제품 「낙상지키미」 측정 앱 화면 시안 · 실제 서비스와 다를 수 있습니다 · 인물 이미지는 AI로 생성한 예시입니다</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="stats" aria-label="핵심 수치">
-    <div class="wrap">
-      <div class="grid">
-        <div class="stat"><div class="n">24<small>년</small></div><div class="l">물리치료사 임상 경력으로 설계한 기준</div></div>
-        <div class="stat"><div class="n">5<small>분</small></div><div class="l">카메라 앞에서 3가지 동작, 터치 없이</div></div>
-        <div class="stat"><div class="n">88.8<small>%</small></div><div class="l">복지관 5곳 89명 조사, 필요성 긍정</div></div>
-        <div class="stat"><div class="n">0<small>건</small></div><div class="l">영상·음성 서버 전송 없음, 기기 안에서 처리</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="business">
-    <div class="wrap">
-      <div class="block-head">
-        <span class="eyebrow">What we do</span>
-        <h2>시니어안심연구소가 하는 일</h2>
-        <p class="lead">낙상은 몸, 사람, 공간이 함께 만듭니다.<br>
-          그래서 세 가지를 같이 보고, 실무자 교육 과정을 준비하고 있습니다.</p>
-      </div>
-      <div class="venues biz">
-        <div class="venue"><h3>① 재기 — 낙상지키미</h3><p>스마트폰 카메라로 균형과 하체 근력을 재는 자가점검 시스템입니다. 복지관·보건소 프로그램에서 월 1회 같은 방법으로 변화를 봅니다.</p></div>
-        <div class="venue"><h3>② 가르치기 — 직원 낙상예방 교육</h3><p>요양시설·주간보호 직원이 이동 보조, 넘어졌을 때 대응, 사고 기록을 직접 해 보는 대면 실습 교육입니다.</p></div>
-        <div class="venue"><h3>③ 살피기 — 주거환경 점검</h3><p>문턱, 욕실, 조명, 통로처럼 넘어지게 만드는 공간을 점검표로 살피고 고칠 목록을 드립니다.</p></div>
-        <div class="venue"><h3>④ 실무자 교육 과정 <small>(준비 중)</small></h3><p>고령자 낙상예방 주거환경 실무를 배우는 대면 교육 과정을 준비하고 있습니다. 일정은 소식에서 알려 드립니다.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="products">
-    <div class="wrap">
-      <div class="block-head">
-        <span class="eyebrow">Product · 낙상지키미</span>
-        <h2>대표 제품 「낙상지키미」<br>측정에서 추적까지, 세 가지 구성</h2>
-        <p class="lead">카메라 측정 앱을 중심으로 종이 검사지와 측정 발판이 단계적으로 더해집니다.<br>
-          모두 같은 임상 기준과 판정 등급을 씁니다.</p>
       </div>
       <div class="products">
         <article class="product">
@@ -750,6 +854,42 @@
       .then(function () { btn.disabled = false; });
   });
 })();
+</script>
+<script type="module">
+import { createHouse } from './js/house.js';
+const nav = document.querySelector('.nav'), hero = document.getElementById('top');
+const navTone = () => nav.classList.toggle('on-dark', hero.getBoundingClientRect().bottom > 70);
+navTone(); addEventListener('scroll', navTone, { passive: true });
+let heroScene, biz;
+try { heroScene = createHouse(document.getElementById('heroCanvas'), { dark: true, state: 'hero' }); } catch (e) { document.getElementById('heroCanvas').style.display = 'none'; }
+try { biz = createHouse(document.getElementById('bizCanvas'), { state: 'measure' }); } catch (e) { document.querySelector('.stage').style.display = 'none'; }
+const tags = { measure: '재기 · 낙상지키미', teach: '가르치기 · 직원 실습', inspect: '살피기 · 주거환경 점검', course: '실무자 교육 과정 · 준비 중' };
+const cards = [...document.querySelectorAll('.stepcard')];
+const pick = () => {
+  const mid = innerHeight * 0.55; let best = cards[0], bd = 1e9;
+  cards.forEach(c => { const r = c.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - mid); if (d < bd) { bd = d; best = c; } });
+  cards.forEach(c => c.classList.toggle('on', c === best));
+  const s = best.dataset.state; if (biz) biz.setState(s); document.getElementById('stageTag').textContent = tags[s];
+};
+pick(); addEventListener('scroll', pick, { passive: true }); addEventListener('resize', pick);
+// 나타나기
+const rvs = document.querySelectorAll('.block-head, .product, .shot, .venue, .guard-steps li, .gallery figure, .faq details, .news li, .stat');
+rvs.forEach((el, i) => { el.classList.add('rv'); el.style.transitionDelay = (i % 4) * 90 + 'ms'; });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+rvs.forEach(el => io.observe(el));
+// 카드 입체 기울기
+if (matchMedia('(hover: hover)').matches) document.querySelectorAll('.product, .stepcard').forEach(el => {
+  el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+    el.style.transform = `perspective(900px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg) translateY(-4px)`; });
+  el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+});
+// 숫자 올라가기
+document.querySelectorAll('.stat .n').forEach(n => {
+  const node = n.firstChild; if (!node || node.nodeType !== 3) return; const end = parseFloat(node.textContent); if (!(end > 0)) return;
+  const dec = (node.textContent.split('.')[1] || '').length;
+  new IntersectionObserver((es, o) => { if (!es[0].isIntersecting) return; o.disconnect(); const t0 = performance.now();
+    const step = now => { const k = Math.min((now - t0) / 1400, 1), v = end * (1 - Math.pow(1 - k, 3)); node.textContent = v.toFixed(dec); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }).observe(n);
+});
 </script>
 </body>
 </html>
