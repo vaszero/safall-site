@@ -7,19 +7,21 @@
 <meta name="description" content="시니어안심연구소는 어르신이 집과 시설에서 넘어지지 않도록 낙상 위험 측정(낙상지키미), 직원·실무자 낙상예방 교육, 고령자 주거환경 점검을 합니다. 2027년 1월 법인 설립 예정.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://safall.kr/">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="img/logo/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="시니어안심연구소">
 <meta property="og:title" content="시니어안심연구소 — 넘어지기 전에, 먼저 살핍니다">
 <meta property="og:description" content="낙상 위험 측정, 직원 낙상예방 교육, 주거환경 점검. 물리치료사 24년 정경 대표가 만드는 시니어안심연구소(2027년 1월 설립 예정).">
 <meta property="og:url" content="https://safall.kr/">
-<meta property="og:image" content="https://safall.kr/img/og-image.jpg">
+<meta property="og:image" content="https://safall.kr/img/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="낙상지키미 — 넘어지기 전에, 집에서 먼저 재 보세요">
+<meta property="og:image:alt" content="시니어안심연구소 — 넘어지기 전에, 먼저 살핍니다">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://safall.kr/img/og-image.jpg">
+<meta name="twitter:image" content="https://safall.kr/img/og-image.jpg?v=2">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -64,7 +66,10 @@
   .nav { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.92); backdrop-filter: saturate(180%) blur(8px); border-bottom: 1px solid var(--line); }
   .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
   .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); }
-  .brand .mark { width: 34px; height: 34px; }
+  .brand .mark { width: 42px; height: 40px; object-fit: contain; }
+  .brand .mark-dark { display: none; }
+  .nav.on-dark .brand .mark-light { display: none; }
+  .nav.on-dark .brand .mark-dark { display: block; }
   .brand .name { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; }
   .brand .tag { font-size: 0.72rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; margin-left: 4px; }
   .menu { display: flex; gap: 22px; align-items: center; }
@@ -445,7 +450,7 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#" aria-label="시니어안심연구소 홈">
-      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0F7A9C"/><path d="M20 7l11 4.5v8.5c0 6.5-4.6 11.3-11 14-6.4-2.7-11-7.5-11-14v-8.5L20 7z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="20" cy="15.5" r="2.3" fill="#fff"/><path d="M20 18.4v6m0 0l-3.4 5m3.4-5l3.4 5M15.6 21.4h8.8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      <img class="mark mark-light" src="img/logo/symbol.svg" alt="" width="40" height="40"><img class="mark mark-dark" src="img/logo/symbol-dark.svg" alt="" width="40" height="40">
       <span class="name">시니어안심연구소</span><span class="tag">설립 예정</span>
     </a>
     <nav class="menu" aria-label="주요 메뉴">
